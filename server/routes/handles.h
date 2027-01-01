@@ -13,4 +13,9 @@ int categories_handler(
     void *cbdata
 );
 
+int stock_movements_handler(
+    struct mg_connection *conn,
+    void *cbdata
+);
+
 #endif
